@@ -1,0 +1,5 @@
+SYNTHETIC DEMONSTRATION DOCUMENT — Audit Compliance Manual, version 1.0
+Section 1. Quarterly audits sample remote access events and confirm the use of approved managed endpoints, VPN, and MFA.
+Section 2. Every security exception must include the approver, business justification, compensating controls, start date, and expiry date.
+Section 3. Audit findings are assigned an owner and tracked to closure with supporting evidence.
+Section 4. Access to Restricted customer data without required approvals is recorded as a control violation.

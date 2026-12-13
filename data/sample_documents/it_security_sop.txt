@@ -1,0 +1,6 @@
+SYNTHETIC DEMONSTRATION DOCUMENT — IT Security SOP, version 2.1
+Section 1. Confidential customer data is classified as Restricted and must be accessed only from centrally managed and encrypted endpoints.
+Section 2. Endpoint security requires full-disk encryption, current endpoint detection software, automatic screen locking, and current security patches.
+Section 3. MFA is mandatory for all remote access to Restricted information. A company-approved VPN is mandatory for offsite access.
+Section 4. Security exceptions must be recorded in the exception register and approved by Information Security, with an expiry date and compensating controls.
+Section 5. Suspected data exposure must be reported to the security incident response team within one hour of discovery.

@@ -1,0 +1,5 @@
+SYNTHETIC DEMONSTRATION DOCUMENT — Employee Handbook, version 1.3
+Section 1. Employees approved for remote work must follow the Remote Work Policy and IT Security SOP.
+Section 2. Employees are responsible for keeping work equipment secure and must complete annual security awareness training.
+Section 3. Managers review remote work arrangements every six months.
+Section 4. Employees should contact HR for questions about remote-work eligibility and Information Security for device or data access exceptions.

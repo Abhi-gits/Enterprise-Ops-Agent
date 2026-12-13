@@ -1,0 +1,6 @@
+SYNTHETIC DEMONSTRATION DOCUMENT — Remote Work Policy, version 1.0
+Section 1. Remote employees may work offsite only using company-managed devices when accessing confidential customer information.
+Section 2. Personal laptops must not be used to store, download, or access confidential customer information, even when a VPN is available.
+Section 3. Remote access requires a company-approved VPN and multifactor authentication (MFA).
+Section 4. Exceptions require written approval from both Information Security and the employee's department head before access is granted.
+Section 5. Employees must report lost or stolen company devices to IT Security immediately.
